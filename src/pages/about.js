@@ -148,6 +148,10 @@ export default function About() {
                 or the library at{' '}
                 <a href="mailto:sik@fiit.stuba.sk">sik@fiit.stuba.sk</a>.
               </p>
+              <p>
+                Logos, screenshots and descriptions are in the{' '}
+                <Link to="/presskit">press kit</Link>.
+              </p>
             </div>
             <address className={styles.address}>
               Faculty of Informatics and Information Technologies

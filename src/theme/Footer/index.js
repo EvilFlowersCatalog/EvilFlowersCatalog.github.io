@@ -66,6 +66,9 @@ export default function Footer() {
             <li>
               <Link to="/about#contact">Contact</Link>
             </li>
+            <li>
+              <Link to="/presskit">Press kit</Link>
+            </li>
           </ul>
         </nav>
       </div>

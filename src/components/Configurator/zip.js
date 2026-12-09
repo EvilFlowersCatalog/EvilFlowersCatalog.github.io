@@ -14,7 +14,10 @@ function crc32(bytes) {
   return (c ^ 0xffffffff) >>> 0;
 }
 
-/** entries: [{name, text, mode}] (mode like 0o644; a name ending in / is a directory). */
+/**
+ * entries: [{name, text, bytes, mode}] (mode like 0o644; a name ending in / is a directory).
+ * Give either text or bytes (a Uint8Array, for images and other binary files).
+ */
 export function zip(entries, when = new Date()) {
   const enc = new TextEncoder();
   // MS-DOS time and date, which every zip tool shows.
@@ -23,9 +26,9 @@ export function zip(entries, when = new Date()) {
   const parts = [];
   const central = [];
   let offset = 0;
-  for (const {name, text = '', mode = 0o644} of entries) {
+  for (const {name, text = '', bytes, mode = 0o644} of entries) {
     const nameBytes = enc.encode(name);
-    const data = enc.encode(text);
+    const data = bytes ?? enc.encode(text);
     const dir = name.endsWith('/');
     const crc = crc32(data);
     const local = new DataView(new ArrayBuffer(30));
