@@ -22,7 +22,7 @@ const NAMES = [
 
 const LOGOS = [
   {file: 'elvira-wordmark', title: 'Wordmark', note: 'For white and light backgrounds.', plate: 'light'},
-  {file: 'elvira-wordmark-red', title: 'Wordmark in red', note: 'For white backgrounds, when the page needs a color.', plate: 'light'},
+  {file: 'elvira-wordmark-red', title: 'Wordmark in red', note: 'For white backgrounds, where a red logo fits better.', plate: 'light'},
   {file: 'elvira-wordmark-white', title: 'Wordmark in white', note: 'For photos, red and dark backgrounds.', plate: 'dark'},
   {file: 'elvira-icon', title: 'Icon', note: 'For app icons, avatars and small spaces.', plate: 'light', square: true},
 ];
@@ -33,13 +33,13 @@ const COLOURS = [
   {name: 'Ink', hex: '#1e1b1a', token: '--e-ink', use: 'Text and the wordmark.'},
   {name: 'Muted', hex: '#625a55', token: '--e-muted', use: 'Secondary text.'},
   {name: 'Rule', hex: '#e5dfdb', token: '--e-rule', use: 'Lines and borders.'},
-  {name: 'Wash', hex: '#f6f4f3', token: '--e-wash', use: 'Quiet panels, code.'},
+  {name: 'Wash', hex: '#f6f4f3', token: '--e-wash', use: 'Panels and code blocks.'},
   {name: 'Paper', hex: '#ffffff', token: '--e-paper', use: 'Background.'},
 ];
 
 const COLOURS_DARK = [
-  {name: 'Red, dark mode', hex: '#ec7a94', token: '--e-accent', use: 'Accent on dark paper.'},
-  {name: 'Ink, dark mode', hex: '#ece7e4', token: '--e-ink', use: 'Text on dark paper.'},
+  {name: 'Red, dark mode', hex: '#ec7a94', token: '--e-accent', use: 'Accent on dark backgrounds.'},
+  {name: 'Ink, dark mode', hex: '#ece7e4', token: '--e-ink', use: 'Text on dark backgrounds.'},
   {name: 'Paper, dark mode', hex: '#151313', token: '--e-paper', use: 'Dark background.'},
 ];
 
@@ -77,7 +77,7 @@ const SHOTS = [
   },
   {
     src: '/presskit/screenshots/search-inside-books.jpg',
-    caption: 'One search covers authors, collections, categories and the text inside books.',
+    caption: 'Search finds passages inside the books and links to the page.',
     alt: 'Search results for “large carnivores”, with matching passages and page numbers from three books',
   },
   {
@@ -92,7 +92,7 @@ const SHOTS = [
   },
   {
     src: '/img/assistant-preview.jpg',
-    caption: `The assistant answers questions about the open book and cites the page. ${BOOK}`,
+    caption: `The AI assistant beside the reader, with numbered sources. ${BOOK}`,
     alt: 'The assistant beside the reader, answering a question about wolves with numbered sources',
   },
 ];
@@ -101,24 +101,24 @@ const TEXTS = [
   {
     title: 'One sentence',
     lang: 'en',
-    text: 'ELVIRA is an open-source digital library platform developed at the Slovak University of Technology in Bratislava.',
+    text: 'ELVIRA is an open-source digital library for research and academia, developed at the Slovak University of Technology in Bratislava.',
   },
   {
     title: 'Paragraph',
     lang: 'en',
     text:
-      'ELVIRA is an open-source digital library platform. It keeps a library’s publications in one catalog, opens them in a reader in the browser, lends protected e-books through Readium LCP, and searches the text inside every book. An assistant answers questions about a book and cites the page. ELVIRA is developed at the Faculty of Informatics and Information Technologies of the Slovak University of Technology in Bratislava, by staff, PhD candidates and student teams. The Slovak University of Technology has used it as its digital library since 2020, and the Catholic University in Ružomberok since 2024. The code is published under the MIT and BSD-3-Clause licenses at github.com/EvilFlowersCatalog.',
+      'ELVIRA is an open-source digital library for research and academia. An institution runs it on its own servers and gets a catalog of its publications, a reader that opens them in the browser, e-book lending, search inside the full text of every book, and an AI assistant that answers from the library’s own collection. It is built on open standards: catalogs are published as OPDS feeds and protected titles are lent with Readium LCP, so readers can also use the e-reader apps they already have. ELVIRA is developed at the Slovak University of Technology in Bratislava, mostly at its Faculty of Informatics and Information Technologies. The university has used it as its digital library since 2020, and the Catholic University in Ružomberok has run its own instance since 2024. The source code is published under the MIT and BSD-3-Clause licenses at github.com/EvilFlowersCatalog.',
   },
   {
     title: 'Jedna veta',
     lang: 'sk',
-    text: 'ELVIRA je open-source platforma pre digitálne knižnice, ktorú vyvíja Slovenská technická univerzita v Bratislave.',
+    text: 'ELVIRA je open-source digitálna knižnica pre výskum a akademické prostredie, vyvíjaná na Slovenskej technickej univerzite v Bratislave.',
   },
   {
     title: 'Odsek',
     lang: 'sk',
     text:
-      'ELVIRA je open-source platforma pre digitálne knižnice. Udržiava publikácie knižnice v jednom katalógu, otvára ich v čítačke v prehliadači, požičiava chránené e-knihy cez Readium LCP a vyhľadáva v texte každej knihy. Asistent odpovedá na otázky ku knihe a uvádza stranu, z ktorej čerpá. ELVIRU vyvíja Fakulta informatiky a informačných technológií Slovenskej technickej univerzity v Bratislave: zamestnanci, doktorandi a študentské tímy. Slovenská technická univerzita ju používa ako svoju digitálnu knižnicu od roku 2020, Katolícka univerzita v Ružomberku od roku 2024. Kód je zverejnený pod licenciami MIT a BSD-3-Clause na github.com/EvilFlowersCatalog.',
+      'ELVIRA je open-source digitálna knižnica pre výskum a akademické prostredie. Inštitúcia ju prevádzkuje na vlastných serveroch a získa katalóg svojich publikácií, čítačku, ktorá ich otvára priamo v prehliadači, požičiavanie e-kníh, vyhľadávanie v plnom texte každej knihy a AI asistenta, ktorý odpovedá z fondu knižnice. Stavia na otvorených štandardoch: katalógy zverejňuje ako OPDS a chránené tituly požičiava cez Readium LCP, takže čitatelia môžu používať aj čítacie aplikácie, ktoré už majú. ELVIRA vzniká na Slovenskej technickej univerzite v Bratislave, najmä na jej Fakulte informatiky a informačných technológií. Univerzita ju používa ako svoju digitálnu knižnicu od roku 2020, Katolícka univerzita v Ružomberku prevádzkuje vlastnú inštaláciu od roku 2024. Zdrojový kód je zverejnený pod licenciami MIT a BSD-3-Clause na github.com/EvilFlowersCatalog.',
   },
 ];
 
@@ -154,8 +154,8 @@ function readme() {
     '-----',
     ...TEXTS.flatMap((t) => ['', `${t.title} (${t.lang})`, '', t.text]),
     '',
-    'Colors',
-    '------',
+    'Colours',
+    '-------',
     '',
     ...[...COLOURS, ...COLOURS_DARK].map((c) => `${c.hex}  ${c.name}: ${c.use}`),
     '',
@@ -298,9 +298,9 @@ export default function Presskit() {
         <header className={styles.head}>
           <h1>Press kit</h1>
           <p className="e-lede e-measure">
-            Logos, colours, screenshots and descriptions for writing about
-            ELVIRA, in posters, slides and articles. Use them freely; the terms
-            are under <a href="#license">License</a>.
+            Logos, colours, fonts, screenshots and ready-made descriptions of
+            ELVIRA for articles, slides and posters. Everything is free to use
+            with credit; see <a href="#license">License</a>.
           </p>
           <p className={styles.actions}>
             <DownloadKit />
@@ -351,14 +351,14 @@ export default function Presskit() {
           </div>
           <ul className={styles.rules}>
             <li>Leave clear space around the logo at least as wide as the E.</li>
-            <li>Use one of the three colors above. Do not stretch, outline or shadow the logo.</li>
+            <li>Use one of the three colours above. Do not stretch, outline or shadow the logo.</li>
             <li>Do not retype the word in another font, or add other words to the logo.</li>
           </ul>
         </section>
 
         <section className={styles.section}>
           <Heading as="h2" id="colors">
-            Colors
+            Colours
           </Heading>
           <p className="e-measure">
             The accent is the red of the Slovak University of Technology. Click
@@ -408,7 +408,7 @@ export default function Presskit() {
             Texts
           </Heading>
           <p className="e-measure">
-            Descriptions to quote as they are or to shorten.
+            Copy them as they are, or shorten them.
           </p>
           <div className={styles.texts}>
             {TEXTS.map((t) => (
